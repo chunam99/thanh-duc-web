@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --background: #edf2f7;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+img {
+  max-width: 100%;
+}
+
+.container,
+.site-container {
+  box-sizing: border-box;
+  width: min(1180px, calc(100% - 80px));
+  max-width: none;
+  margin-inline: auto;
+}
+
+@media (min-width: 1400px) {
+  .container,
+  .site-container {
+    width: min(1220px, calc(100% - 140px));
+  }
+}
+
+@media (max-width: 1150px) {
+  .container,
+  .site-container {
+    width: calc(100% - 64px);
+  }
+}
+
+@media (max-width: 920px) {
+  .container,
+  .site-container {
+    width: calc(100% - 48px);
+  }
+}
+
+@media (max-width: 700px) {
+  .container,
+  .site-container {
+    width: calc(100% - 36px);
+  }
+}
+
+@media (max-width: 370px) {
+  .container,
+  .site-container {
+    width: calc(100% - 28px);
+  }
+}
+
+@media (min-width: 921px) and (max-width: 1300px) {
+  .container,
+  .site-container {
+    width: calc(100% - 140px);
+  }
+}
+
+@media print {
+  .container,
+  .site-container {
+    width: 100%;
+  }
+}
+
+.slide-in {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 650ms ease, transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.slide-in-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

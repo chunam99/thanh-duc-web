@@ -1,0 +1,41 @@
+import type { ListSection, PartnerItem } from "@/lib/types";
+import { PartnerGlyph } from "./icons";
+import { ContentSection } from "./ContentSection";
+
+export function Partners({ data }: { data: ListSection<PartnerItem> }) {
+  return (
+    <ContentSection
+      id="doi-tac"
+      className="scroll-mt-24 bg-[#f4f7fb]"
+      containerClassName="py-16 sm:py-20"
+    >
+      <div className="mb-10 sm:mb-12">
+        <h2 className="text-3xl font-bold text-[#173d70] sm:text-4xl">
+          {data.title}
+        </h2>
+      </div>
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {data.items.map((partner) => (
+          <article
+            key={partner.id}
+            className="flex min-h-20 items-center gap-4 rounded-xl border border-slate-100 bg-white px-5 py-4 shadow-sm"
+          >
+            {partner.logoUrl ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={partner.logoUrl}
+                alt={partner.name}
+                className="h-10 w-16 object-contain"
+              />
+            ) : (
+              <PartnerGlyph name={partner.icon} />
+            )}
+            <p className="text-sm font-semibold text-slate-700">
+              {partner.name}
+            </p>
+          </article>
+        ))}
+      </div>
+    </ContentSection>
+  );
+}
