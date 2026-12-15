@@ -1,16 +1,19 @@
 import type { AboutContent } from "@/lib/types";
+import Image from "next/image";
 import { ContentSection } from "./ContentSection";
 
 export function About({ data }: { data: AboutContent }) {
   return (
     <ContentSection id="gioi-thieu" className="scroll-mt-24 bg-white" containerClassName="py-16 sm:py-20">
       <div className="grid items-center gap-10 md:grid-cols-[0.95fr_1.05fr] lg:gap-16">
-        <div className="relative">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+        <div className="relative h-64 w-full sm:h-80">
+          <Image
             src={data.imageUrl}
             alt="Đội ngũ Thanh Đức"
-            className="h-64 w-full rounded-3xl object-cover shadow-xl shadow-slate-900/10 sm:h-80"
+            fill
+            sizes="(max-width: 768px) 100vw, 50vw"
+            unoptimized={!data.imageUrl.startsWith("/")}
+            className="rounded-3xl object-cover shadow-xl shadow-slate-900/10"
           />
         </div>
         <div className="pt-2 md:py-4">

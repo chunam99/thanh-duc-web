@@ -1,4 +1,5 @@
 import type { ListSection, PartnerItem } from "@/lib/types";
+import Image from "next/image";
 import { PartnerGlyph } from "./icons";
 import { ContentSection } from "./ContentSection";
 
@@ -21,10 +22,12 @@ export function Partners({ data }: { data: ListSection<PartnerItem> }) {
             className="flex min-h-20 items-center gap-4 rounded-xl border border-slate-100 bg-white px-5 py-4 shadow-sm"
           >
             {partner.logoUrl ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
+              <Image
                 src={partner.logoUrl}
                 alt={partner.name}
+                width={64}
+                height={40}
+                unoptimized={!partner.logoUrl.startsWith("/")}
                 className="h-10 w-16 object-contain"
               />
             ) : (

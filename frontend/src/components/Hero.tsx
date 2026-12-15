@@ -1,4 +1,5 @@
 import type { HeroContent } from "@/lib/types";
+import Image from "next/image";
 import Link from "next/link";
 import { ContentSection } from "./ContentSection";
 
@@ -6,7 +7,7 @@ export function Hero({ data }: { data: HeroContent }) {
   return (
     <ContentSection
       id="trang-chu"
-      className="scroll-mt-24 bg-gradient-to-br from-[#f4f8fd] via-white to-[#edf4fb]"
+      className="scroll-mt-24 bg-linear-to-br from-[#f4f8fd] via-white to-[#edf4fb]"
       containerClassName="py-12 sm:py-16 lg:py-20"
     >
       <div className="grid items-center gap-10 lg:grid-cols-[1.02fr_0.98fr] lg:gap-14">
@@ -51,12 +52,14 @@ export function Hero({ data }: { data: HeroContent }) {
             </span>
           </div>
         </div>
-        <div className="relative mx-auto w-full max-w-xl lg:max-w-none">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+        <div className="relative mx-auto h-75 w-full max-w-xl lg:max-w-none sm:h-100 lg:h-120">
+          <Image
             src={data.imageUrl}
             alt={data.companyName}
-            className="h-[300px] w-full rounded-[28px] object-cover shadow-2xl shadow-[#193b61]/20 sm:h-[400px] lg:h-[480px]"
+            fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            unoptimized={!data.imageUrl.startsWith("/")}
+            className="rounded-[28px] object-cover shadow-2xl shadow-[#193b61]/20"
           />
           <div className="absolute -bottom-5 left-4 right-4 rounded-2xl border border-white/70 bg-white/95 p-5 shadow-xl backdrop-blur sm:bottom-7 sm:-left-8 sm:right-8 sm:p-6">
             <p className="text-xs font-bold tracking-[0.16em] text-[#1F4E8C]">

@@ -1,4 +1,5 @@
 import type { ListSection, TeamItem } from "@/lib/types";
+import Image from "next/image";
 import { ContentSection } from "./ContentSection";
 
 export function Team({ data }: { data: ListSection<TeamItem> }) {
@@ -11,10 +12,13 @@ export function Team({ data }: { data: ListSection<TeamItem> }) {
         {data.items.map((member) => (
           <article key={member.id} className="rounded-2xl border border-slate-100 bg-white p-5 shadow-[0_8px_28px_rgba(15,45,80,0.05)] transition hover:-translate-y-1 hover:shadow-lg">
             <div className="mx-auto h-28 w-28 overflow-hidden rounded-full border-4 border-blue-50">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <Image
                 src={member.photoUrl}
                 alt={member.name}
+                width={112}
+                height={112}
+                sizes="112px"
+                unoptimized={!member.photoUrl.startsWith("/")}
                 className="h-full w-full object-cover"
               />
             </div>

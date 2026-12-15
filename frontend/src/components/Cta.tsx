@@ -1,4 +1,5 @@
 import type { CtaContent } from "@/lib/types";
+import Image from "next/image";
 import Link from "next/link";
 import { ContentSection } from "./ContentSection";
 
@@ -6,8 +7,14 @@ export function Cta({ data }: { data: CtaContent }) {
   return (
     <ContentSection className="bg-white" containerClassName="py-10 sm:py-14">
       <div className="relative isolate overflow-hidden rounded-3xl bg-[#173d70] px-7 py-10 text-white shadow-xl shadow-blue-950/15 sm:px-10 sm:py-12 lg:flex lg:items-center lg:justify-between lg:gap-10 lg:px-14">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={data.imageUrl} alt="" aria-hidden className="absolute inset-0 -z-20 h-full w-full object-cover" />
+        <Image
+          src={data.imageUrl}
+          alt=""
+          fill
+          sizes="100vw"
+          unoptimized={!data.imageUrl.startsWith("/")}
+          className="-z-20 object-cover"
+        />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#173d70]/95 via-[#173d70]/90 to-[#173d70]/75" />
         <div className="pointer-events-none absolute -right-12 -top-24 h-72 w-72 rounded-full border-[36px] border-white/[0.06]" />
         <div className="relative max-w-2xl">
