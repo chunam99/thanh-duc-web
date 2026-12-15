@@ -209,12 +209,12 @@ function ObjectForm({
   fields,
   onSave,
 }: {
-  values: Record<string, string>;
+  values: object;
   fields: [string, string, "text" | "textarea"][];
   onSave: (payload: Record<string, unknown>) => Promise<void>;
 }) {
-  const [form, setForm] = useState(values);
-  useEffect(() => setForm(values), [values]);
+  const [form, setForm] = useState(() => toStringRecord(values));
+  useEffect(() => setForm(toStringRecord(values)), [values]);
   return (
     <form
       className="space-y-4"
@@ -246,6 +246,12 @@ function ObjectForm({
         Lưu
       </button>
     </form>
+  );
+}
+
+function toStringRecord(values: object): Record<string, string> {
+  return Object.fromEntries(
+    Object.entries(values).map(([key, value]) => [key, String(value ?? "")]),
   );
 }
 
