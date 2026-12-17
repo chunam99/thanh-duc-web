@@ -1,15 +1,23 @@
 export interface HeroContent {
   eyebrow: string;
+  eyebrowEn?: string;
   companyName: string;
+  companyNameEn?: string;
   description: string;
+  descriptionEn?: string;
+  tagline?: string;
+  taglineEn?: string;
   taxId: string;
   address: string;
+  addressEn?: string;
   imageUrl: string;
 }
 
 export interface AboutContent {
   title: string;
+  titleEn?: string;
   body: string;
+  bodyEn?: string;
   imageUrl: string;
 }
 
@@ -17,46 +25,59 @@ export interface ServiceItem {
   id: string;
   icon: string;
   label: string;
+  labelEn?: string;
   title: string;
+  titleEn?: string;
   description: string;
+  descriptionEn?: string;
 }
 
 export interface ReasonItem {
   id: string;
   icon: string;
   title: string;
+  titleEn?: string;
   description: string;
+  descriptionEn?: string;
 }
 
 export interface TeamItem {
   id: string;
   name: string;
+  nameEn?: string;
   photoUrl: string;
   bullets: string[];
+  bulletsEn?: string[];
 }
 
 export interface PartnerItem {
   id: string;
   name: string;
+  nameEn?: string;
   icon: string;
   logoUrl: string;
 }
 
 export interface ListSection<T> {
   title: string;
+  titleEn?: string;
   items: T[];
 }
 
 export interface CtaContent {
   headline: string;
+  headlineEn?: string;
   imageUrl: string;
 }
 
 export interface ContactContent {
   title: string;
+  titleEn?: string;
   address: string;
+  addressEn?: string;
   email: string;
   phone: string;
+  mapUrl?: string;
 }
 
 export interface SiteContent {

@@ -28,14 +28,20 @@ export function getContent() {
   return request<SiteContent>("/content");
 }
 
-export function updateSection(section: string, payload: Record<string, unknown>) {
+export function updateSection(
+  section: string,
+  payload: Record<string, unknown>,
+) {
   return request(`/content/${section}`, {
     method: "PUT",
     body: JSON.stringify(payload),
   });
 }
 
-export function addItem(section: ListSectionKey, payload: Record<string, unknown>) {
+export function addItem(
+  section: ListSectionKey,
+  payload: Record<string, unknown>,
+) {
   return request(`/content/${section}/items`, {
     method: "POST",
     body: JSON.stringify(payload),

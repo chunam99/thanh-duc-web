@@ -14,7 +14,9 @@ export function ContentSection({
   return (
     <section id={id} className={className}>
       <div>
-        <div className={`container site-container ${containerClassName}`}>{children}</div>
+        <div className={`container site-container ${containerClassName}`}>
+          {children}
+        </div>
       </div>
     </section>
   );

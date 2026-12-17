@@ -122,15 +122,6 @@ export const seedContent: SiteContent = {
           'Chứng chỉ kiểm toán viên',
         ],
       },
-      {
-        id: 'tm-hue',
-        name: 'Chu Thị Huệ',
-        photoUrl: '/images/team-5.jpg',
-        bullets: [
-          'Cử nhân Đại học kinh tế - Luật',
-          'Chứng chỉ kiểm toán viên',
-        ],
-      },
     ],
   },
   partners: {
@@ -202,5 +193,52 @@ export const seedContent: SiteContent = {
     address: 'Tầng 5, toà nhà 97 Nguyễn Công Trứ, P.Sài Gòn, Tp.HCM',
     email: 'hanhto@thanhducco.com.vn',
     phone: '+84 908 834 420',
+    mapUrl: '',
   },
 };
+
+Object.assign(seedContent.hero, {
+  eyebrowEn: 'ACCOUNTING · AUDIT · ADVISORY',
+  companyNameEn: 'THANH DUC AUDITING AND CONSULTING COMPANY LIMITED',
+  descriptionEn: 'Supporting businesses with professional accounting, audit and advisory services since 2002.',
+  tagline: 'Vững số liệu, an tâm phát triển',
+  taglineEn: 'Clear numbers. Confident growth.',
+  addressEn: '5th Floor, 97 Nguyen Cong Tru Building, Sai Gon Ward, Ho Chi Minh City',
+});
+Object.assign(seedContent.about, {
+  titleEn: 'About Us',
+  bodyEn: 'Established in 2002, we are proud to be one of Vietnam’s trusted providers of accounting, auditing and advisory services. Guided by integrity, professionalism, confidentiality and professional ethics, our experienced team is extensively trained in accounting, auditing and tax. We are committed to delivering high-quality, timely and reliable services.',
+});
+Object.assign(seedContent.services, { titleEn: 'Our Services' });
+Object.assign(seedContent.services.items[0], { labelEn: 'FINANCIAL AUDIT', titleEn: 'Audit Services', descriptionEn: 'Professional and dedicated service' });
+Object.assign(seedContent.services.items[1], { labelEn: 'ACCOUNTING', titleEn: 'Accounting Services', descriptionEn: 'Reliable, timely and high-quality support' });
+Object.assign(seedContent.services.items[2], { labelEn: 'TAX & FINANCIAL ADVISORY', titleEn: 'Tax and Financial Advisory', descriptionEn: 'Comprehensive advice to help manage risk' });
+Object.assign(seedContent.services.items[3], { labelEn: 'M&A', titleEn: 'Mergers and Acquisitions Advisory', descriptionEn: 'Maximizing transaction value' });
+Object.assign(seedContent.reasons, { titleEn: 'Why Choose Us?' });
+Object.assign(seedContent.reasons.items[0], { titleEn: 'Experienced Expert Team', descriptionEn: 'Our directors and auditors bring extensive experience across a wide range of industries. We combine strong technical expertise with a deep understanding of Vietnam’s business environment and our clients’ needs.' });
+Object.assign(seedContent.reasons.items[1], { titleEn: 'A Skilled and Professionally Trained Team', descriptionEn: 'Our staff are carefully selected and continually develop their expertise through programs from ACCA, CPA Australia, VACPA, VTCA, the Ministry of Finance, international organizations and in-house training. We also invest in organizational and management skills.' });
+Object.assign(seedContent.reasons.items[2], { titleEn: 'In-depth Knowledge of Vietnamese and International Law', descriptionEn: 'Our experts understand tax, accounting and financial systems, Vietnamese business regulations and international standards. This practical knowledge helps us work with relevant authorities while protecting our clients’ interests.' });
+Object.assign(seedContent.reasons.items[3], { titleEn: 'Reasonable Fees', descriptionEn: 'We build long-term client relationships through high-quality services at reasonable fees. At Thanh Duc, we value our clients’ interests and satisfaction.' });
+Object.assign(seedContent.team, { titleEn: 'OUR AUDITORS' });
+const teamTranslations: [string, string[]][] = [
+  ['Trinh Thi Thanh Ha', ['Bachelor’s degrees in Economics, Foreign Languages and Law', 'Certified Public Auditor', 'Chairwoman of the Members’ Council']],
+  ['Dao Vu Thien Long', ['Bachelor’s degree in Economics', 'Certified Public Auditor', 'Director and legal representative']],
+  ['Nguyen Ngoc Tuyen', ['Bachelor’s degrees in Finance and Accounting, and Law', 'Certified Public Auditor']],
+  ['Hoang Thi Xuan Thuy', ['Bachelor’s degree in Finance and Accounting', 'Certified Public Auditor']],
+];
+seedContent.team.items.forEach((item, index) => Object.assign(item, { nameEn: teamTranslations[index][0], bulletsEn: teamTranslations[index][1] }));
+Object.assign(seedContent.partners, { titleEn: 'OUR PARTNERS' });
+const partnerNamesEn: Record<string, string> = {
+  'pt-bachkhoa': 'Bach Khoa Transport Trading Services Company Limited',
+  'pt-hoanmy': 'Hoan My Medical Corporation',
+  'pt-hoanmy-sv': 'Hoan My Healthcare Services Joint Stock Company',
+  'pt-piano': 'Nghe Tam Piano Import Export Trading Company Limited',
+  'pt-sambu': 'Sambu Fine Vietnam Company Limited',
+  'pt-dp': 'DP Systems Electronic Mechanical Technology Vietnam',
+  'pt-daixuyen': 'Dai Xuyen Handicrafts Company Limited',
+  'pt-tanquanglap': 'Tan Quang Lap Company Limited',
+  'pt-thakral': 'Thakral Timepiece Vietnam Company Limited',
+};
+seedContent.partners.items.forEach((item) => Object.assign(item, { nameEn: partnerNamesEn[item.id] ?? item.name }));
+Object.assign(seedContent.cta, { headlineEn: 'Let us support you, so you can focus on growing your business.' });
+Object.assign(seedContent.contact, { titleEn: 'Contact Us', addressEn: '5th Floor, 97 Nguyen Cong Tru Building, Sai Gon Ward, Ho Chi Minh City' });

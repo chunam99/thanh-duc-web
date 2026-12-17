@@ -2,8 +2,18 @@ import type { HeroContent } from "@/lib/types";
 import Image from "next/image";
 import Link from "next/link";
 import { ContentSection } from "./ContentSection";
+import type { Language } from "@/lib/locale";
+import { localized, uiText } from "@/lib/locale";
+import { FiArrowRight } from "react-icons/fi";
 
-export function Hero({ data }: { data: HeroContent }) {
+export function Hero({
+  data,
+  language,
+}: {
+  data: HeroContent;
+  language: Language;
+}) {
+  const text = uiText[language];
   return (
     <ContentSection
       id="trang-chu"
@@ -14,48 +24,48 @@ export function Hero({ data }: { data: HeroContent }) {
         <div className="relative z-10">
           <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#d7e4f3] bg-white px-4 py-2 text-[11px] font-bold tracking-[0.16em] text-[#1F4E8C] shadow-sm sm:text-xs">
             <span className="h-2 w-2 rounded-full bg-emerald-500" />
-            {data.eyebrow}
+            {localized(data.eyebrow, data.eyebrowEn, language)}
           </p>
           <h1 className="max-w-2xl text-3xl font-bold leading-tight tracking-tight text-[#173d70] sm:text-4xl lg:text-[46px]">
-            {data.companyName}
+            {localized(data.companyName, data.companyNameEn, language)}
           </h1>
           <p className="mt-5 max-w-xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
-            {data.description}
+            {localized(data.description, data.descriptionEn, language)}
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
               href="#lien-he"
               className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#1F4E8C] px-7 text-sm font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:-translate-y-0.5 hover:bg-[#173d70]"
             >
-              Nhận tư vấn
+              {text.consult}
             </Link>
             <Link
               href="#dich-vu"
               className="inline-flex min-h-12 items-center justify-center rounded-full border border-slate-300 bg-white px-7 text-sm font-semibold text-[#1F4E8C] transition hover:border-[#1F4E8C] hover:bg-blue-50"
             >
-              Khám phá dịch vụ{" "}
-              <span className="ml-2" aria-hidden>
-                →
-              </span>
+              {text.explore}{" "}
+              <FiArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
             </Link>
           </div>
           <div className="mt-8 flex flex-col gap-2 border-t border-slate-200 pt-5 text-sm text-slate-500 sm:flex-row sm:gap-8">
             <span>
-              <strong className="font-semibold text-slate-700">MST:</strong>{" "}
+              <strong className="font-semibold text-slate-700">
+                {text.taxId}
+              </strong>{" "}
               {data.taxId}
             </span>
             <span>
               <strong className="font-semibold text-slate-700">
-                Văn phòng:
+                {text.office}
               </strong>{" "}
-              {data.address}
+              {localized(data.address, data.addressEn, language)}
             </span>
           </div>
         </div>
         <div className="relative mx-auto h-75 w-full max-w-xl lg:max-w-none sm:h-100 lg:h-120">
           <Image
             src={data.imageUrl}
-            alt={data.companyName}
+            alt={localized(data.companyName, data.companyNameEn, language)}
             fill
             sizes="(max-width: 1024px) 100vw, 50vw"
             unoptimized={!data.imageUrl.startsWith("/")}
@@ -66,7 +76,11 @@ export function Hero({ data }: { data: HeroContent }) {
               THANH ĐỨC
             </p>
             <p className="mt-1 text-lg font-semibold text-slate-800 sm:text-xl">
-              Vững số liệu, an tâm phát triển
+              {localized(
+                data.tagline || text.heroTagline,
+                data.taglineEn,
+                language,
+              )}
             </p>
           </div>
         </div>
