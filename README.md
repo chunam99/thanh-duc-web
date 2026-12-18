@@ -2,17 +2,9 @@
 
 ## Chạy local
 
-Cần 2 terminal:
+Chỉ cần chạy frontend:
 
 ```bash
-# Backend — http://localhost:4000
-cd backend
-npm install
-npm run start:dev
-```
-
-```bash
-# Frontend — http://localhost:3000
 cd frontend
 npm install
 npm run dev
@@ -21,7 +13,11 @@ npm run dev
 - Trang giới thiệu: http://localhost:3000
 - Quản trị nội dung: http://localhost:3000/admin
 
-## API
+Nội dung trang được đọc và cập nhật trực tiếp trong `frontend/data/content.json` qua API route nội bộ của Next.js. Thay đổi lưu trong file này khi chạy local.
+
+Backend NestJS vẫn được giữ trong thư mục `backend` để kết nối sau. Bản lưu file cục bộ phù hợp khi phát triển local; khi deploy trên Vercel, cần chuyển lưu trữ sang backend hoặc cơ sở dữ liệu để dữ liệu cập nhật được giữ bền vững.
+
+## Backend API (dùng sau)
 
 | Method | Path                          | Mô tả                                                                                      |
 | ------ | ----------------------------- | ------------------------------------------------------------------------------------------ |
@@ -32,5 +28,5 @@ npm run dev
 | PUT    | `/content/:section/items/:id` | Sửa một mục                                                                                |
 | DELETE | `/content/:section/items/:id` | Xóa một mục                                                                                |
 
-Dữ liệu lưu tại `backend/data/content.json`.
+Khi bật backend, dữ liệu backend lưu tại `backend/data/content.json`.
 # thanh-duc-web

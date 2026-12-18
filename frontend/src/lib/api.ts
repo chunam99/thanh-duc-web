@@ -1,15 +1,7 @@
 import type { ListSectionKey, SiteContent } from "./types";
 
-const API_URL =
-  process.env.NEXT_PUBLIC_API_URL ??
-  (process.env.NODE_ENV === "development" ? "http://localhost:4000" : "");
-
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
-  if (!API_URL) {
-    throw new Error("Chưa cấu hình NEXT_PUBLIC_API_URL cho backend.");
-  }
-
-  const res = await fetch(`${API_URL}${path}`, {
+  const res = await fetch(`/api${path}`, {
     ...init,
     headers: {
       "Content-Type": "application/json",

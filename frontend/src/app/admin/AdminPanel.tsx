@@ -78,9 +78,7 @@ export function AdminPanel() {
   const [saving, setSaving] = useState(false);
   async function load() {
     try { setContent(await getContent()); setError(""); }
-    catch { setError(process.env.NODE_ENV === "production" && !process.env.NEXT_PUBLIC_API_URL
-      ? "Admin đang dùng dữ liệu xem trước. Hãy cấu hình NEXT_PUBLIC_API_URL sau khi backend được deploy."
-      : "Không kết nối được backend (http://localhost:4000). Hãy chạy backend trước."); }
+    catch { setError("Không đọc được dữ liệu trong frontend/data/content.json. Hãy kiểm tra file dữ liệu và thử lại."); }
   }
   useEffect(() => { void load(); }, []);
   async function save(section: string, payload: Record<string, unknown>) {

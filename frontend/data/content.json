@@ -15,7 +15,7 @@
   },
   "about": {
     "title": "Về Chúng tôi",
-    "body": "Được thành lập từ năm 2002, chúng tôi tự hào là một trong các công ty cung cấp dịch vụ kế toán, kiểm toán và tư vấn uy tín trong ngành tại Việt Nam. Dựa trên các nguyên tắc tâm, chuyên nghiệp, bảo mật và tuân thủ đạo đức nghề nghiệp, cùng với đội ngũ là những người được đào tạo chuyên sâu về kế toán, kiểm toán và thuế, giàu kinh nghiệm làm việc với mục tiêu nhằm cung cấp dịch vụ chất lượng, kịp thời và đáng tin cậy.",
+    "body": "Được thành lập từ năm 2002, chúng tôi tự hào là một trong các công ty cung cấp dịch vụ kế toán, kiểm toán và tư vấn uy tín trong ngành tại Việt Nam. Dựa trên các nguyên tắc tận tâm, chuyên nghiệp, bảo mật và tuân thủ đạo đức nghề nghiệp, cùng với đội ngũ là những người được đào tạo chuyên sâu về kế toán, kiểm toán và thuế, giàu kinh nghiệm làm việc với mục tiêu nhằm cung cấp dịch vụ chất lượng, kịp thời và đáng tin cậy.",
     "imageUrl": "/images/about-team.jpg",
     "titleEn": "About Us",
     "bodyEn": "Established in 2002, we are proud to be one of Vietnam’s trusted providers of accounting, auditing and advisory services. Guided by integrity, professionalism, confidentiality and professional ethics, our experienced team is extensively trained in accounting, auditing and tax. We are committed to delivering high-quality, timely and reliable services."
@@ -81,7 +81,7 @@
         "id": "rsn-training",
         "icon": "training",
         "title": "Đội ngũ nhân viên được đào tạo bài bản, chuyên nghiệp",
-        "description": "Tất cả các nhân viên tại THANH DUC đều được tuyển chọn kỹ gạo và thường xuyên được, toan đốn, đào tạo chuyên môn qua các chương trình đào tạo của ACCA, CPA Australia; Hiệp hội kiểm toán viên hành nghề (VACPA); Hiệp hội tư vấn thuế (VTCA); Bộ Tài Chính, các tổ chức quốc tế và đào tạo nội bộ. Bên cạnh việc tập trung đào tạo các kỹ năng chuyên môn, chúng tôi còn tập trung đào tạo các kỹ năng tổ chức quản lý.",
+        "description": "Tất cả các nhân viên tại THANH DUC đều được tuyển chọn gắt gao và thường xuyên được trau dồi, đào tạo chuyên môn qua các chương trình đào tạo của ACCA; CPA Australia; Hiệp hội kiểm toán viên hành nghề (VACPA); Hiệp hội tư vấn thuế (VTCA); Bộ Tài Chính, các tổ chức quốc tế và đào tạo nội bộ. Bên cạnh việc tập trung đào tạo các kỹ năng chuyên môn, chúng tôi còn tập trung đào tạo các kỹ năng tổ chức quản lý.",
         "titleEn": "A Skilled and Professionally Trained Team",
         "descriptionEn": "Our staff are carefully selected and continually develop their expertise through training programs from ACCA, CPA Australia, VACPA, VTCA, the Ministry of Finance, international organizations and in-house programs. We also invest in organizational and management skills."
       },
@@ -89,7 +89,7 @@
         "id": "rsn-law",
         "icon": "law",
         "title": "Hiểu biết sâu rộng về pháp luật Việt Nam và quốc tế",
-        "description": "Với kinh nghiệm tích luỹ sau nhiều năm làm việc với các công ty trong nước và quốc tế, các chuyên gia tại THANH DUC am hiểu tương tận về thuế, hệ thống tài chính – kế toán và pháp luật về kinh tế cũng như pháp luật chuyên ngành riêng của các doanh nghiệp tại Việt Nam cũng như các quy định, chuẩn mực quốc tế. Chính sự am hiểu và kinh nghiệm thực tế nêu chúng tôi hoàn toàn có khả năng phối hợp cùng các cơ quan chức năng để giải quyết nhu cầu về dịch vụ mà vẫn đảm bảo lợi ích của khách hàng.",
+        "description": "Với kinh nghiệm tích luỹ sau nhiều năm làm việc với các công ty trong nước và quốc tế, các chuyên gia tại THANH DUC am hiểu tường tận về thuế, hệ thống tài chính – kế toán và pháp luật về kinh tế cũng như pháp luật chuyên ngành riêng của các doanh nghiệp tại Việt Nam cũng như các quy định, chuẩn mực quốc tế. Chính sự am hiểu và kinh nghiệm thực tế nên chúng tôi hoàn toàn có khả năng phối hợp cùng các cơ quan chức năng để giải quyết nhu cầu về dịch vụ mà vẫn đảm bảo lợi ích của khách hàng.",
         "titleEn": "In-depth Knowledge of Vietnamese and International Law",
         "descriptionEn": "Years of work with local and international companies have given our experts a thorough understanding of tax, accounting and financial systems, Vietnamese business and industry regulations, and international standards. This practical knowledge helps us work with relevant authorities while protecting our clients’ interests."
       },
@@ -110,7 +110,7 @@
       {
         "id": "tm-ha",
         "name": "Trịnh Thị Thanh Hà",
-        "photoUrl": "/images/team-1.jpg",
+        "photoUrl": "/images/thanhha.png",
         "bullets": [
           "Cử nhân Đại học Kinh tế Tp.HCM, Đại học Ngoại ngữ Hà Nội, Đại học Luật Tp.HCM",
           "Chứng chỉ kiểm toán viên",
@@ -126,7 +126,7 @@
       {
         "id": "tm-long",
         "name": "Đào Vũ Thiên Long",
-        "photoUrl": "/images/team-2.jpg",
+        "photoUrl": "/images/daovu.png",
         "bullets": [
           "Cử nhân Đại học Kinh tế TP.HCM",
           "Chứng chỉ kiểm toán viên",
@@ -142,7 +142,7 @@
       {
         "id": "tm-tuyen",
         "name": "Nguyễn Ngọc Tuyền",
-        "photoUrl": "/images/team-3.jpg",
+        "photoUrl": "/images/tuyen.png",
         "bullets": [
           "Cử nhân Đại học Tài chính kế toán Tp.HCM, Đại học Luật Tp.HCM",
           "Chứng chỉ kiểm toán viên"
@@ -156,7 +156,7 @@
       {
         "id": "tm-thuy",
         "name": "Hoàng Thị Xuân Thuý",
-        "photoUrl": "/images/team-4.jpg",
+        "photoUrl": "/images/thuy.png",
         "bullets": [
           "Cử nhân Đại học Tài chính Kế toán Tp.HCM",
           "Chứng chỉ kiểm toán viên"
@@ -248,7 +248,7 @@
     "title": "Liên hệ",
     "address": "Tầng 5, toà nhà 97 Nguyễn Công Trứ, P.Sài Gòn, Tp.HCM",
     "email": "hanhto@thanhducco.com.vn",
-    "phone": "+84 908 834 420",
+    "phone": "+84 843 999 998",
     "titleEn": "Contact Us",
     "addressEn": "5th Floor, 97 Nguyen Cong Tru Building, Sai Gon Ward, Ho Chi Minh City",
     "mapUrl": ""
