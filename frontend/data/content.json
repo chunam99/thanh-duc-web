@@ -2,23 +2,23 @@
   "hero": {
     "eyebrow": "KẾ TOÁN · KIỂM TOÁN · TƯ VẤN",
     "companyName": "CÔNG TY TNHH KIỂM TOÁN VÀ TƯ VẤN THANH ĐỨC",
-    "description": "Đồng hành cùng doanh nghiệp bằng dịch vụ kế toán, kiểm toán và tư vấn chuyên nghiệp từ năm 2002.",
+    "description": "Đồng hành cùng doanh nghiệp bằng các giải pháp trọn gói về kiểm toán, kế toán, thuế, tài chính và nhân lực từ năm 2002.",
     "taxId": "0302644392",
-    "address": "Tầng 5, toà nhà 97 Nguyễn Công Trứ, P.Sài Gòn, Tp.HCM",
+    "address": "Tầng 5, tòa nhà 97 Nguyễn Công Trứ, phường Sài Gòn, Tp. Hồ Chí Minh, Việt Nam",
     "imageUrl": "/images/cityscape.jpg",
     "eyebrowEn": "ACCOUNTING · AUDIT · ADVISORY",
     "companyNameEn": "THANH DUC AUDITING AND CONSULTING COMPANY LIMITED",
-    "descriptionEn": "Supporting businesses with professional accounting, audit and advisory services since 2002.",
-    "addressEn": "5th Floor, 97 Nguyen Cong Tru Building, Sai Gon Ward, Ho Chi Minh City",
-    "tagline": "Vững số liệu, an tâm phát triển",
-    "taglineEn": "Clear numbers. Confident growth."
+    "descriptionEn": "Supporting businesses with comprehensive solutions in audit, accounting, tax, finance, and human resources since 2002.",
+    "addressEn": "5th Floor, 97 Nguyen Cong Tru Building, Sai Gon Ward, Ho Chi Minh City, Vietnam",
+    "tagline": "Mang tri thức và sự bền vững phục vụ khách hàng",
+    "taglineEn": "Bringing knowledge and sustainability to serve our clients"
   },
   "about": {
     "title": "Về Chúng tôi",
-    "body": "Được thành lập từ năm 2002, chúng tôi tự hào là một trong các công ty cung cấp dịch vụ kế toán, kiểm toán và tư vấn uy tín trong ngành tại Việt Nam. Dựa trên các nguyên tắc tận tâm, chuyên nghiệp, bảo mật và tuân thủ đạo đức nghề nghiệp, cùng với đội ngũ là những người được đào tạo chuyên sâu về kế toán, kiểm toán và thuế, giàu kinh nghiệm làm việc với mục tiêu nhằm cung cấp dịch vụ chất lượng, kịp thời và đáng tin cậy.",
+    "body": "Được thành lập từ năm 2002, Thanh Đức tự hào là một trong các công ty kiểm toán và tư vấn uy tín hàng đầu của ngành kiểm toán Việt Nam. Hầu hết các thành viên sáng lập và đội ngũ quản lý đều từng làm việc tại các công ty kiểm toán lớn như AFC (trực thuộc Bộ Tài chính), là nguyên thanh tra viên Sở Tài chính Tp.HCM và giữ vị trí lãnh đạo tại các Tổng Công ty nhà nước. Ngoài việc tinh tường môi trường kinh doanh, luật lệ và văn hóa Việt Nam, đội ngũ của chúng tôi còn am hiểu các thông lệ kinh doanh theo chuẩn mực quốc tế, thông thạo các ngôn ngữ Việt Nam, Anh, Hoa, Hàn, Nhật để phục vụ các doanh nghiệp trong nước và đa quốc gia.",
     "imageUrl": "/images/about-team.jpg",
     "titleEn": "About Us",
-    "bodyEn": "Established in 2002, we are proud to be one of Vietnam’s trusted providers of accounting, auditing and advisory services. Guided by integrity, professionalism, confidentiality and professional ethics, our experienced team is extensively trained in accounting, auditing and tax. We are committed to delivering high-quality, timely and reliable services."
+    "bodyEn": "Established in 2002, Thanh Duc is proud to be one of the leading and most trusted auditing and consulting firms in Vietnam. Most of our founding members and management team previously worked at major audit firms such as AFC (under the Ministry of Finance), served as former inspectors at the Ho Chi Minh City Department of Finance, and held leadership positions at state-owned corporations. In addition to a deep understanding of Vietnam’s business environment, laws, and culture, our team is well-versed in international business practices and standards. Fluent in Vietnamese, English, Chinese, Korean, and Japanese, we proudly serve both domestic and multinational clients."
   },
   "services": {
     "title": "Dịch vụ của chúng tôi",
@@ -28,40 +28,70 @@
         "icon": "audit",
         "label": "FINANCIAL AUDIT",
         "title": "Dịch vụ kiểm toán",
-        "description": "Chuyên nghiệp, tận tâm",
+        "description": "Kiểm toán báo cáo tài chính hàng năm, kiểm toán nội bộ và quản lý rủi ro, kiểm toán công trình xây dựng, kiểm toán mục đích đặc biệt và soát xét báo cáo tài chính.",
         "labelEn": "FINANCIAL AUDIT",
         "titleEn": "Audit Services",
-        "descriptionEn": "Professional and dedicated service"
+        "descriptionEn": "Annual financial statement audits, internal audits and risk management, construction project audits, special-purpose audits, and financial statement reviews."
       },
       {
         "id": "svc-accounting",
         "icon": "accounting",
-        "label": "ACCOUNTING",
-        "title": "Dịch vụ kế toán",
-        "description": "Chất lượng, kịp thời, đáng tin cậy",
-        "labelEn": "ACCOUNTING",
-        "titleEn": "Accounting Services",
-        "descriptionEn": "Reliable, timely and high-quality support"
-      },
-      {
-        "id": "svc-tax",
-        "icon": "tax",
-        "label": "TAX CALCULATOR",
-        "title": "Tư vấn thuế và tài chính",
-        "description": "Toàn thể, tối ưu hoá rủi ro",
-        "labelEn": "TAX & FINANCIAL ADVISORY",
-        "titleEn": "Tax and Financial Advisory",
-        "descriptionEn": "Comprehensive advice to help manage risk"
+        "label": "TAX & ACCOUNTING",
+        "title": "Dịch vụ tư vấn thuế và kế toán",
+        "description": "Tư vấn kê khai, quyết toán và hoàn thuế; thiết lập hệ thống kế toán, hạch toán chứng từ, lập sổ sách, báo cáo tài chính, tính lương và cho thuê kế toán trưởng.",
+        "labelEn": "TAX & ACCOUNTING",
+        "titleEn": "Tax and Accounting Services",
+        "descriptionEn": "Tax declaration, finalization, and refund advisory; accounting system setup, bookkeeping, financial reporting, payroll services, and temporary chief accountant staffing."
       },
       {
         "id": "svc-ma",
         "icon": "ma",
         "label": "M&A",
         "title": "Tư vấn mua bán sáp nhập (M&A)",
-        "description": "Tối đa hoá giá trị thương vụ",
+        "description": "Tư vấn toàn diện các thương vụ mua bán và sáp nhập doanh nghiệp, giúp tối đa hoá giá trị thương vụ.",
         "labelEn": "M&A",
-        "titleEn": "Mergers and Acquisitions Advisory",
-        "descriptionEn": "Maximizing transaction value"
+        "titleEn": "Mergers and Acquisitions (M&A) Advisory",
+        "descriptionEn": "Comprehensive advisory on mergers and acquisitions to help maximize transaction value."
+      },
+      {
+        "id": "svc-legal",
+        "icon": "law",
+        "label": "LEGAL & CORPORATE SUPPORT",
+        "title": "Tư vấn thủ tục pháp lý và hỗ trợ doanh nghiệp",
+        "description": "Đăng ký thành lập mới, sáp nhập, chia tách, giải thể; thay đổi ngành nghề, vốn điều lệ, người đại diện pháp luật, trụ sở và đăng ký mã số thuế.",
+        "labelEn": "LEGAL & CORPORATE SUPPORT",
+        "titleEn": "Legal Procedures and Corporate Support",
+        "descriptionEn": "Business registration, mergers, spin-offs, and dissolution; changes to business lines, charter capital, legal representatives, addresses, and tax code registration."
+      },
+      {
+        "id": "svc-review",
+        "icon": "tax",
+        "label": "ACCOUNTING & TAX REVIEW",
+        "title": "Kiểm tra, soát xét số liệu kế toán và khai thuế",
+        "description": "Kiểm tra tính hợp pháp, hợp lệ của hóa đơn, chứng từ; rà soát quy trình xử lý số liệu, sổ sách kế toán, báo cáo tài chính và tờ khai thuế.",
+        "labelEn": "ACCOUNTING & TAX REVIEW",
+        "titleEn": "Accounting Data and Tax Filing Review",
+        "descriptionEn": "Verifying the legality and validity of invoices and vouchers; reviewing data processing, accounting books, financial statements, and tax declarations."
+      },
+      {
+        "id": "svc-valuation",
+        "icon": "cost",
+        "label": "VALUATION",
+        "title": "Thẩm định giá, xác định giá trị doanh nghiệp",
+        "description": "Cung cấp dịch vụ thẩm định giá chuyên nghiệp và xác định giá trị doanh nghiệp phục vụ các mục đích tài chính, đầu tư.",
+        "labelEn": "VALUATION",
+        "titleEn": "Appraisal and Business Valuation",
+        "descriptionEn": "Professional asset appraisal and enterprise valuation services for financial and investment purposes."
+      },
+      {
+        "id": "svc-training",
+        "icon": "training",
+        "label": "ACCOUNTING TRAINING",
+        "title": "Đào tạo kỹ năng thực hành kế toán",
+        "description": "Chương trình kết hợp với các trường Đại học tại Tp.HCM: thực hành lập chứng từ, ghi sổ, lập báo cáo tài chính và kê khai thuế, bảo hiểm.",
+        "labelEn": "ACCOUNTING TRAINING",
+        "titleEn": "Practical Accounting Skills Training",
+        "descriptionEn": "Programs in collaboration with universities in Ho Chi Minh City: hands-on training in vouchers, bookkeeping, financial reporting, tax filing, and insurance."
       }
     ],
     "titleEn": "Our Services"
@@ -105,22 +135,28 @@
     "titleEn": "Why Choose Us?"
   },
   "team": {
-    "title": "ĐỘI NGŨ KIỂM TOÁN VIÊN",
+    "title": "BAN LÃNH ĐẠO VÀ CỐ VẤN",
     "items": [
       {
         "id": "tm-ha",
         "name": "Trịnh Thị Thanh Hà",
         "photoUrl": "/images/thanhha.png",
         "bullets": [
-          "Cử nhân Đại học Kinh tế Tp.HCM, Đại học Ngoại ngữ Hà Nội, Đại học Luật Tp.HCM",
-          "Chứng chỉ kiểm toán viên",
-          "Chủ tịch Hội đồng thành viên công ty"
+          "Chủ tịch Hội đồng Quản trị, Thành viên sáng lập (hơn 40 năm kinh nghiệm)",
+          "Cử nhân Tài chính, Cử nhân Luật, Cử nhân tiếng Anh",
+          "Kiểm toán viên cấp Nhà nước Việt Nam; Hội viên VAA và VACPA",
+          "Chứng chỉ hành nghề Thẩm định viên (Bộ Tài chính) và Đại lý thuế (Tổng cục Thuế)",
+          "Nguyên quyền Trưởng phòng kế hoạch Công ty CP Hợp tác Kinh tế và XNK SAVIMEX",
+          "Email: hatrinh@thanhducco.com.vn"
         ],
         "nameEn": "Trinh Thi Thanh Ha",
         "bulletsEn": [
-          "Bachelor’s degrees in Economics, Foreign Languages and Law",
-          "Certified Public Auditor",
-          "Chairwoman of the Members’ Council"
+          "Chairwoman of the Board, Founding Member (over 40 years of experience)",
+          "Bachelor’s degrees in Finance, Law, and English",
+          "Vietnam State Auditor; Member of VAA and VACPA",
+          "Licensed Appraiser (Ministry of Finance) and Tax Agent (General Department of Taxation)",
+          "Former Acting Head of Planning Department, SAVIMEX",
+          "Email: hatrinh@thanhducco.com.vn"
         ]
       },
       {
@@ -128,15 +164,39 @@
         "name": "Đào Vũ Thiên Long",
         "photoUrl": "/images/daovu.png",
         "bullets": [
-          "Thạc sĩ Đại học Kinh tế TP.HCM",
-          "Chứng chỉ kiểm toán viên",
-          "Giám đốc, người đại diện theo pháp luật của công ty"
+          "Tổng Giám đốc, người đại diện theo pháp luật, Thành viên sáng lập (gần 25 năm kinh nghiệm)",
+          "Thạc sĩ Tài chính, Cử nhân Kế toán",
+          "Kiểm toán viên cấp Nhà nước Việt Nam; Hội viên VACPA",
+          "Chứng chỉ hành nghề Đại lý thuế của Tổng cục Thuế Việt Nam",
+          "Email: longdao@thanhducco.com.vn"
         ],
         "nameEn": "Dao Vu Thien Long",
         "bulletsEn": [
-          "Master’s Degree, University of Economics",
-          "Certified Public Auditor",
-          "Director and legal representative"
+          "General Director, Legal Representative, Founding Member (nearly 25 years of experience)",
+          "Master’s Degree in Finance, Bachelor’s Degree in Accounting",
+          "Vietnam State Auditor; Member of VACPA",
+          "Licensed Tax Agent (General Department of Taxation of Vietnam)",
+          "Email: longdao@thanhducco.com.vn"
+        ]
+      },
+      {
+        "id": "tm-thuy",
+        "name": "Hoàng Thị Xuân Thủy",
+        "photoUrl": "/images/thuy.png",
+        "bullets": [
+          "Kiểm toán viên cấp cao (gần 40 năm kinh nghiệm)",
+          "Cử nhân Kinh tế; Kiểm toán viên Nhà nước Việt Nam; Hội viên VACPA",
+          "Nguyên Thanh tra viên Sở Tài chính Tp.HCM, nguyên Trưởng phòng nghiệp vụ kiểm toán thuộc Bộ Tài chính",
+          "Nguyên Kế toán trưởng Tổng Công ty VLXD Số 1 - CTCP",
+          "Email: thuyhoang@thanhducco.com.vn"
+        ],
+        "nameEn": "Hoang Thi Xuan Thuy",
+        "bulletsEn": [
+          "Senior Auditor (nearly 40 years of experience)",
+          "Bachelor’s Degree in Economics; Vietnam State Auditor; Member of VACPA",
+          "Former Inspector at HCMC Department of Finance, former Head of Audit Division under the Ministry of Finance",
+          "Former Chief Accountant of FiCO (Construction Materials Corporation No.1 - JSC)",
+          "Email: thuyhoang@thanhducco.com.vn"
         ]
       },
       {
@@ -144,97 +204,116 @@
         "name": "Nguyễn Ngọc Tuyền",
         "photoUrl": "/images/tuyen.png",
         "bullets": [
-          "Cử nhân Đại học Tài chính kế toán Tp.HCM, Đại học Luật Tp.HCM",
-          "Chứng chỉ kiểm toán viên"
+          "Kiểm toán viên cấp cao (gần 40 năm kinh nghiệm)",
+          "Cử nhân Kinh tế, Cử nhân Luật; Kiểm toán viên cấp Nhà nước Việt Nam; Hội viên VACPA",
+          "Nguyên Thanh tra viên Sở Tài chính Tp.HCM, nguyên Trưởng phòng nghiệp vụ kiểm toán thuộc Bộ Tài chính",
+          "Nguyên Kế toán trưởng Tổng Công ty VLXD Số 1 - CTCP",
+          "Email: tuyennguyen@thanhducco.com.vn"
         ],
         "nameEn": "Nguyen Ngoc Tuyen",
         "bulletsEn": [
-          "Bachelor’s degrees in Finance and Accounting, and Law",
-          "Certified Public Auditor"
-        ]
-      },
-      {
-        "id": "tm-thuy",
-        "name": "Hoàng Thị Xuân Thuý",
-        "photoUrl": "/images/thuy.png",
-        "bullets": [
-          "Cử nhân Đại học Tài chính Kế toán Tp.HCM",
-          "Chứng chỉ kiểm toán viên"
-        ],
-        "nameEn": "Hoang Thi Xuan Thuy",
-        "bulletsEn": [
-          "Bachelor’s degree in Finance and Accounting",
-          "Certified Public Auditor"
+          "Senior Auditor (nearly 40 years of experience)",
+          "Bachelor’s degrees in Economics and Law; Vietnam State Auditor; Member of VACPA",
+          "Former Inspector at HCMC Department of Finance, former Head of Audit Division under the Ministry of Finance",
+          "Former Chief Accountant of FiCO (Construction Materials Corporation No.1 - JSC)",
+          "Email: tuyennguyen@thanhducco.com.vn"
         ]
       }
     ],
-    "titleEn": "OUR AUDITORS"
+    "titleEn": "LEADERSHIP & ADVISORS"
   },
   "partners": {
     "title": "ĐỐI TÁC CỦA CHÚNG TÔI",
     "items": [
       {
-        "id": "pt-bachkhoa",
-        "name": "Công ty TNHH SX TM DV Vận tải Bách Khoa",
-        "icon": "truck",
-        "logoUrl": "",
-        "nameEn": "Bach Khoa Transport Trading Services Company Limited"
-      },
-      {
         "id": "pt-hoanmy",
-        "name": "Công ty CP Y khoa Hoàn Mỹ",
-        "icon": "hospital",
-        "logoUrl": "",
-        "nameEn": "Hoan My Medical Corporation"
+        "name": "Hoàn Mỹ",
+        "nameEn": "Hoan My",
+        "logoUrl": "/images/partners/hoan-my.png"
       },
       {
-        "id": "pt-hoanmy-sv",
-        "name": "Công ty Cổ phần Dịch vụ Sức khỏe Hoàn Mỹ",
-        "icon": "hospital",
-        "logoUrl": "",
-        "nameEn": "Hoan My Healthcare Services Joint Stock Company"
+        "id": "pt-bachkhoa",
+        "name": "Bách Khoa",
+        "nameEn": "Bach Khoa",
+        "logoUrl": "/images/partners/bach-khoa.png"
       },
       {
-        "id": "pt-piano",
-        "name": "Công ty TNHH TM XNK Piano Nghệ Tâm",
-        "icon": "piano",
-        "logoUrl": "",
-        "nameEn": "Nghe Tam Piano Import Export Trading Company Limited"
+        "id": "pt-vietthuong",
+        "name": "Việt Thương Music",
+        "nameEn": "Viet Thuong Music",
+        "logoUrl": "/images/partners/viet-thuong-music.png"
       },
       {
-        "id": "pt-sambu",
-        "name": "Công ty TNHH Sambu Fine Việt Nam",
-        "icon": "shoes",
-        "logoUrl": "",
-        "nameEn": "Sambu Fine Vietnam Company Limited"
+        "id": "pt-anthai",
+        "name": "An Thái",
+        "nameEn": "An Thai",
+        "logoUrl": "/images/partners/an-thai.png"
       },
       {
-        "id": "pt-dp",
-        "name": "DP Systems Electronic Mechanical Technology Vietnam",
-        "icon": "kit",
-        "logoUrl": "",
-        "nameEn": "DP Systems Electronic Mechanical Technology Vietnam"
+        "id": "pt-thaichau",
+        "name": "Thái Châu",
+        "nameEn": "Thai Chau",
+        "logoUrl": "/images/partners/thai-chau.png"
       },
       {
-        "id": "pt-daixuyen",
-        "name": "Công ty TNHH Mỹ nghệ Đại Xuyên",
-        "icon": "craft",
-        "logoUrl": "",
-        "nameEn": "Dai Xuyen Handicrafts Company Limited"
+        "id": "pt-apt",
+        "name": "APT Geotextile",
+        "nameEn": "APT Geotextile",
+        "logoUrl": "/images/partners/apt-geotextile.png"
       },
       {
-        "id": "pt-tanquanglap",
-        "name": "Công ty TNHH Tân Quang Lập",
-        "icon": "bed",
-        "logoUrl": "",
-        "nameEn": "Tan Quang Lap Company Limited"
+        "id": "pt-saigonx",
+        "name": "SaigonX",
+        "nameEn": "SaigonX",
+        "logoUrl": "/images/partners/saigonx.png"
       },
       {
-        "id": "pt-thakral",
-        "name": "Công ty TNHH Thakral Timepiece Việt Nam",
-        "icon": "watch",
-        "logoUrl": "",
-        "nameEn": "Thakral Timepiece Vietnam Company Limited"
+        "id": "pt-huro",
+        "name": "Huro Biotech",
+        "nameEn": "Huro Biotech",
+        "logoUrl": "/images/partners/huro-biotech.png"
+      },
+      {
+        "id": "pt-tameco",
+        "name": "TAMECO",
+        "nameEn": "TAMECO",
+        "logoUrl": "/images/partners/tameco.png"
+      },
+      {
+        "id": "pt-dvci-q1",
+        "name": "Công ty TNHH MTV Dịch vụ Công ích Quận 1",
+        "nameEn": "District 1 Public Service Company Limited",
+        "logoUrl": "/images/partners/dvci-quan-1.png"
+      },
+      {
+        "id": "pt-tra-vinh",
+        "name": "Công ty Cổ phần Công trình Đô thị Trà Vinh",
+        "nameEn": "Tra Vinh Urban Works Joint Stock Company",
+        "logoUrl": "/images/partners/do-thi-tra-vinh.png"
+      },
+      {
+        "id": "pt-resco",
+        "name": "RESCO B",
+        "nameEn": "RESCO B",
+        "logoUrl": "/images/partners/resco-b.png"
+      },
+      {
+        "id": "pt-genkitech",
+        "name": "GTS Genkitech Solutions",
+        "nameEn": "GTS Genkitech Solutions",
+        "logoUrl": "/images/partners/genkitech.png"
+      },
+      {
+        "id": "pt-jinmyung",
+        "name": "Jinmyung Co., Ltd",
+        "nameEn": "Jinmyung Co., Ltd",
+        "logoUrl": "/images/partners/jinmyung.png"
+      },
+      {
+        "id": "pt-yukuen",
+        "name": "Yu Kuen",
+        "nameEn": "Yu Kuen",
+        "logoUrl": "/images/partners/yu-kuen.png"
       }
     ],
     "titleEn": "OUR PARTNERS"
@@ -246,11 +325,13 @@
   },
   "contact": {
     "title": "Liên hệ",
-    "address": "Tầng 5, toà nhà 97 Nguyễn Công Trứ, P.Sài Gòn, Tp.HCM",
-    "email": "hanhto@thanhducco.com.vn",
-    "phone": "+84 843 999 998",
+    "address": "Tầng 5, tòa nhà 97 Nguyễn Công Trứ, phường Sài Gòn, Tp. Hồ Chí Minh, Việt Nam",
+    "email": "hatrinh@thanhducco.com.vn",
+    "phone": "+84 908 834 420",
     "titleEn": "Contact Us",
-    "addressEn": "5th Floor, 97 Nguyen Cong Tru Building, Sai Gon Ward, Ho Chi Minh City",
-    "mapUrl": ""
+    "addressEn": "5th Floor, 97 Nguyen Cong Tru Building, Sai Gon Ward, Ho Chi Minh City, Vietnam",
+    "mapUrl": "",
+    "phoneSecondary": "+84 843 999 998",
+    "emailSecondary": "longdao@thanhducco.com.vn"
   }
 }

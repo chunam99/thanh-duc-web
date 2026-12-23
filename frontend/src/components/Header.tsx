@@ -55,7 +55,8 @@ export function Header({
       document.removeEventListener("pointerdown", closeOnOutsideInteraction);
   }, [menuOpen]);
 
-  const cleanPhone = phone.replace(/\s+/g, "");
+  const primaryPhone = phone.split(/[;,]/, 1)[0].trim();
+  const cleanPhone = primaryPhone.replace(/\s+/g, "");
 
   return (
     <header
@@ -111,7 +112,7 @@ export function Header({
                 className="h-3.5 w-3.5 stroke-[2.2]"
               />
             </span>
-            <span>{phone}</span>
+            <span>{primaryPhone}</span>
           </a>
 
           <div

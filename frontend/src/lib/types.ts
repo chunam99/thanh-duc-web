@@ -54,7 +54,6 @@ export interface PartnerItem {
   id: string;
   name: string;
   nameEn?: string;
-  icon: string;
   logoUrl: string;
 }
 
@@ -76,7 +75,9 @@ export interface ContactContent {
   address: string;
   addressEn?: string;
   email: string;
+  emailSecondary?: string;
   phone: string;
+  phoneSecondary?: string;
   mapUrl?: string;
 }
 

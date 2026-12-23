@@ -191,8 +191,10 @@ export const seedContent: SiteContent = {
   contact: {
     title: 'Liên hệ',
     address: 'Tầng 5, toà nhà 97 Nguyễn Công Trứ, P.Sài Gòn, Tp.HCM',
-    email: 'hanhto@thanhducco.com.vn',
+    email: 'hatrinh@thanhducco.com.vn',
+    emailSecondary: 'longdao@thanhducco.com.vn',
     phone: '+84 908 834 420',
+    phoneSecondary: '+84 843 999 998',
     mapUrl: '',
   },
 };

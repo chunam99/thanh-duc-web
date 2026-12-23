@@ -5,16 +5,9 @@ import {
   FiDollarSign,
   FiFileText,
   FiGrid,
-  FiHome,
-  FiMusic,
   FiPercent,
-  FiPlusSquare,
-  FiScissors,
-  FiShoppingBag,
   FiTrendingUp,
-  FiTruck,
   FiUsers,
-  FiWatch,
 } from "react-icons/fi";
 
 const iconClass = "h-7 w-7 stroke-[1.7]";
@@ -23,6 +16,9 @@ const serviceIcons: Record<string, IconType> = {
   accounting: FiBookOpen,
   tax: FiPercent,
   ma: FiBriefcase,
+  law: FiFileText,
+  cost: FiDollarSign,
+  training: FiBookOpen,
 };
 
 const reasonIcons: Record<string, IconType> = {
@@ -30,17 +26,6 @@ const reasonIcons: Record<string, IconType> = {
   training: FiBookOpen,
   law: FiFileText,
   cost: FiDollarSign,
-};
-
-const partnerIcons: Record<string, IconType> = {
-  piano: FiMusic,
-  shoes: FiShoppingBag,
-  kit: FiBriefcase,
-  bed: FiHome,
-  watch: FiWatch,
-  hospital: FiPlusSquare,
-  truck: FiTruck,
-  craft: FiScissors,
 };
 
 function MappedIcon({
@@ -72,16 +57,6 @@ export function ReasonIcon({ name }: { name: string }) {
       name={name}
       icons={reasonIcons}
       className="h-6 w-6 stroke-[1.7]"
-    />
-  );
-}
-
-export function PartnerGlyph({ name }: { name: string }) {
-  return (
-    <MappedIcon
-      name={name}
-      icons={partnerIcons}
-      className="h-8 w-8 stroke-[1.6]"
     />
   );
 }

@@ -42,7 +42,9 @@ const fields: Record<"hero" | "about" | "cta" | "contact", Field[]> = {
     { key: "title", label: "Tiêu đề", enKey: "titleEn", enLabel: "Title" },
     { key: "address", label: "Địa chỉ", enKey: "addressEn", enLabel: "Address" },
     { key: "email", label: "Email", shared: true },
+    { key: "emailSecondary", label: "Email phụ", shared: true },
     { key: "phone", label: "Điện thoại", shared: true },
+    { key: "phoneSecondary", label: "Điện thoại phụ", shared: true },
     { key: "mapUrl", label: "URL nhúng Google Maps (để trống sẽ dùng địa chỉ)", shared: true },
   ],
 };
@@ -65,7 +67,6 @@ const listFields: Record<ListSectionKey, Field[]> = {
   ],
   partners: [
     { key: "name", label: "Tên đối tác", enKey: "nameEn", enLabel: "Partner name", type: "textarea" },
-    { key: "icon", label: "Icon", shared: true },
     { key: "logoUrl", label: "URL logo", shared: true },
   ],
 };

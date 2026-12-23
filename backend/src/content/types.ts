@@ -80,7 +80,9 @@ export interface ContactContent {
   address: string;
   addressEn?: string;
   email: string;
+  emailSecondary?: string;
   phone: string;
+  phoneSecondary?: string;
   mapUrl?: string;
 }
 

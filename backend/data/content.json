@@ -254,10 +254,12 @@
   "contact": {
     "title": "Liên hệ",
     "address": "Tầng 5, toà nhà 97 Nguyễn Công Trứ, P.Sài Gòn, Tp.HCM",
-    "email": "hanhto@thanhducco.com.vn",
+    "email": "hatrinh@thanhducco.com.vn",
     "phone": "+84 908 834 420",
     "titleEn": "Contact Us",
     "addressEn": "5th Floor, 97 Nguyen Cong Tru Building, Sai Gon Ward, Ho Chi Minh City",
-    "mapUrl": ""
+    "mapUrl": "",
+    "phoneSecondary": "+84 843 999 998",
+    "emailSecondary": "longdao@thanhducco.com.vn"
   }
 }

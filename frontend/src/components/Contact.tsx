@@ -79,12 +79,13 @@ export function Contact({
           <h3 className="mb-2 font-semibold text-slate-900">
             {uiText[language].email}
           </h3>
-          <a
-            href={`mailto:${data.email}`}
-            className="break-all text-sm text-slate-600 hover:text-[#1F4E8C]"
-          >
-            {data.email}
-          </a>
+          <div className="space-y-1.5 text-sm">
+            {[data.email, data.emailSecondary].filter((email): email is string => Boolean(email)).map((email) => (
+              <a key={email} href={`mailto:${email}`} className="block break-all text-slate-600 hover:text-[#1F4E8C]">
+                {email}
+              </a>
+            ))}
+          </div>
         </div>
         <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
           <span className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-[#1F4E8C]">
@@ -93,12 +94,13 @@ export function Contact({
           <h3 className="mb-2 font-semibold text-slate-900">
             {uiText[language].phone}
           </h3>
-          <a
-            href={`tel:${data.phone.replace(/\s/g, "")}`}
-            className="text-sm text-slate-600 hover:text-[#1F4E8C]"
-          >
-            {data.phone}
-          </a>
+          <div className="space-y-1.5 text-sm">
+            {[data.phone, data.phoneSecondary].filter((phone): phone is string => Boolean(phone)).map((phone) => (
+              <a key={phone} href={`tel:${phone.replace(/[\s()-]/g, "")}`} className="block text-slate-600 hover:text-[#1F4E8C]">
+                {phone}
+              </a>
+            ))}
+          </div>
         </div>
       </div>
       <div className="mt-8 grid gap-5 lg:grid-cols-2 lg:items-stretch">

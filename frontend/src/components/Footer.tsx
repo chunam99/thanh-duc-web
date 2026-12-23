@@ -78,20 +78,20 @@ export function Footer({
             {language === "en" ? "Contact" : "Liên hệ"}
           </h2>
           <div className="mt-4 space-y-3 text-sm text-blue-100/75">
-            <a
-              href={`tel:${content.contact.phone.replace(/\s/g, "")}`}
-              className="flex items-center gap-2.5 hover:text-white"
-            >
-              <FiPhone aria-hidden="true" className="h-4 w-4 shrink-0" />
-              {content.contact.phone}
-            </a>
-            <a
-              href={`mailto:${content.contact.email}`}
-              className="flex items-center gap-2.5 break-all hover:text-white"
-            >
-              <FiMail aria-hidden="true" className="h-4 w-4 shrink-0" />
-              {content.contact.email}
-            </a>
+            {[content.contact.phone, content.contact.phoneSecondary].filter((phone): phone is string => Boolean(phone)).map((phone, index) => (
+              <a key={phone} href={`tel:${phone.replace(/[\s()-]/g, "")}`} className="flex items-center gap-2.5 hover:text-white">
+                {index === 0 && <FiPhone aria-hidden="true" className="h-4 w-4 shrink-0" />}
+                {index > 0 && <span className="w-4 shrink-0" />}
+                {phone}
+              </a>
+            ))}
+            {[content.contact.email, content.contact.emailSecondary].filter((email): email is string => Boolean(email)).map((email, index) => (
+              <a key={email} href={`mailto:${email}`} className="flex items-center gap-2.5 break-all hover:text-white">
+                {index === 0 && <FiMail aria-hidden="true" className="h-4 w-4 shrink-0" />}
+                {index > 0 && <span className="w-4 shrink-0" />}
+                {email}
+              </a>
+            ))}
             <a
               href="#lien-he"
               onClick={(event) => {
